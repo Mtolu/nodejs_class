@@ -18,3 +18,4 @@ let this_is_a_Variable = 100;
 let $dollerSign = 50;
 
 console.log(x * b);
+//print() git commit -m"feature:wrote print comment
